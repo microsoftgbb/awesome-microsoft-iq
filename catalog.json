@@ -1,0 +1,110 @@
+{
+  "reviewed": "2026-12-09",
+  "categories": [
+    {
+      "id": "microsoft-iq",
+      "title": "Microsoft IQ",
+      "description": "Start with the shared enterprise intelligence layer and see how the four IQ services fit together.",
+      "resources": [
+        {"title": "Microsoft IQ documentation", "url": "https://learn.microsoft.com/en-us/microsoft-iq/", "type": "Documentation", "description": "The official starting point for Work IQ, Fabric IQ, Foundry IQ, and Web IQ.", "featured": true},
+        {"title": "Microsoft IQ Solution Accelerator", "url": "https://github.com/microsoft/microsoft-iq-solution-accelerator", "type": "Sample", "description": "A supply-chain reference solution combining Work IQ, Fabric IQ, and Foundry IQ. Some integrations are preview; intended for evaluation and demonstrations.", "featured": true},
+        {"title": "Solution accelerator architecture", "url": "https://github.com/microsoft/microsoft-iq-solution-accelerator/blob/main/docs/TechnicalArchitecture.md", "type": "Architecture", "description": "Explore how the accelerator connects enterprise knowledge, business data, and Copilot workflows."},
+        {"title": "IQ Showcase", "url": "https://iqshowcase.com/", "type": "Demo", "description": "Explore IQ click-through demos, architecture stories, and presentation assets. The landing page is public; actual showcases are private and invitation-only.", "featured": true, "spotlight": 1, "interactive": {"access": "Invitation required", "description": "Step through agent scenarios scene by scene and explore narrated architecture stories. These are guided showcases, not an unrestricted live API playground."}},
+        {"title": "IQ Radar", "url": "https://microsoftgbb.github.io/iq-radar/", "type": "Tool", "description": "Explore capability maturity, availability, and cited sources across the four IQ services. Status applies to each specific route, not to an entire product.", "featured": true, "spotlight": 2, "interactive": {"access": "Public browser explorer", "description": "Explore the Over The Horizon capability and availability view, with cited sources and review dates. An interactive reference, not a live service test."}},
+        {"title": "IQ Connectivity", "url": "https://microsoftgbb.github.io/iq-radar/?radar=connectivity", "type": "Architecture", "description": "See which products connect to each IQ, with route-specific status, prerequisites, caveats, and supporting sources.", "featured": true, "spotlight": 3, "interactive": {"access": "Public browser explorer", "description": "Explore the connection map to understand which products connect to each IQ and inspect route-specific context. Does not connect to your tenant or execute API calls."}},
+        {"title": "IQ Build Spectrum", "url": "https://microsoftgbb.github.io/iq-radar/?radar=connectivity&view=spectrum", "type": "Architecture", "description": "Compare Consume, Configure, Compose, and Code approaches by customization, effort, and control.", "featured": true, "spotlight": 4, "interactive": {"access": "Public browser explorer", "description": "Explore the Consume, Configure, Compose, and Code spectrum to compare effort and control. A planning aid, not a deployment wizard."}}
+      ]
+    },
+    {
+      "id": "business-plugins",
+      "title": "Business plugins",
+      "description": "Reusable business context and guidance in Microsoft IQ. These are not the same as coding-agent plugin packages or Dataverse plugins.",
+      "resources": [
+        {"title": "Build your first Microsoft IQ Business plugin", "url": "https://github.com/microsoft/ignite26-LAB670", "type": "Lab", "description": "Microsoft Ignite lab for curating reusable business context, testing grounded answers, and connecting business processes. Requires access to the relevant lab services and sources.", "featured": true},
+        {"title": "Business plugin mission guide", "url": "https://github.com/microsoft/ignite26-LAB670/blob/main/instructions/README.md", "type": "Lab", "description": "Seven business challenges spanning Work IQ, Fabric IQ, Foundry IQ, connected systems, and a reusable process catalog."},
+        {"title": "Business-process recipes", "url": "https://github.com/microsoft/ignite26-LAB670/blob/main/instructions/zava-business-plugins.md", "type": "Guide", "description": "Fictional Zava scenarios with source selection, curation guidance, draft deliverables, and human-approval boundaries."},
+        {"title": "Connected business journeys", "url": "https://github.com/microsoft/ignite26-LAB670/blob/main/instructions/zava-agent-factory.md", "type": "Guide", "description": "Connect business-process steps through reviewed evidence handoffs rather than unrestricted autonomous actions."},
+        {"title": "Business Applications in Work IQ", "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq", "type": "Documentation", "description": "Related but distinct: business data, processes, and operational context from Dynamics 365 and Power Apps, with existing permissions preserved."}
+      ]
+    },
+    {
+      "id": "work-iq",
+      "title": "Work IQ",
+      "description": "Workplace context: people, collaboration, organizational knowledge, and workflows.",
+      "resources": [
+        {"title": "Work IQ overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/", "type": "Documentation", "description": "Understand chat, context, tools, workspaces, governance, and API access.", "featured": true},
+        {"title": "Work IQ MCP server, CLI, and plugins", "url": "https://github.com/microsoft/work-iq", "type": "Tool", "description": "Official repository for connecting coding assistants to Work IQ, with setup and administration guidance.", "featured": true},
+        {"title": "Work IQ developer plugin catalog", "url": "https://github.com/microsoft/work-iq/blob/main/PLUGINS.md", "type": "Tool", "description": "Coding-agent plugins for Work IQ, Microsoft 365 Agents Toolkit, and read-only productivity workflows. Distinct from Microsoft IQ business plugins."},
+        {"title": "Work IQ administrator enablement", "url": "https://github.com/microsoft/work-iq/blob/main/ADMIN-INSTRUCTIONS.md", "type": "Guide", "description": "Tenant administrator setup and consent guidance for the repository's Work IQ integration."},
+        {"title": "Work IQ samples", "url": "https://github.com/microsoft/work-iq-samples", "type": "Sample", "description": "Official sample code for building with Work IQ."},
+        {"title": "Work IQ A2A overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/a2a/overview", "type": "Documentation", "description": "Agent-to-agent collaboration for conversational workplace intelligence."},
+        {"title": "Work IQ A2A quickstart", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/a2a/quickstart", "type": "Guide", "description": "Test tenant configuration with an Entra application and the A2A sample; requires tenant enablement and the documented permissions."},
+        {"title": "Work IQ A2A notebook", "url": "https://github.com/microsoft/iqdeepdive/blob/main/notebooks/workiq-a2a.ipynb", "type": "Lab", "description": "A practical A2A notebook from Microsoft's IQ Deep Dive workshop."},
+        {"title": "Microsoft 365 Copilot and Work IQ interactive demo", "url": "https://interactivedemo.microsoft.com/", "type": "Demo", "description": "Explore real REST, MCP, and A2A surfaces plus developer and evaluation tools. Live A2A and REST interactions require sign-in.", "interactive": {"access": "Sign-in for live interactions", "description": "Explore MCP sample requests and responses, talk to Work IQ through A2A, and inspect REST requests in Demo or Live mode. Live access depends on your account and tenant configuration."}},
+        {"title": "Work IQ REST overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/rest/overview", "type": "Documentation", "description": "REST integration for applications using Work IQ."},
+        {"title": "Work IQ in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/work-iq", "type": "Guide", "description": "Connect Foundry agents to workplace context through Work IQ."}
+      ]
+    },
+    {
+      "id": "fabric-iq",
+      "title": "Fabric IQ",
+      "description": "Business context: unified data, semantic models, ontologies, and relationships.",
+      "resources": [
+        {"title": "What is Fabric IQ?", "url": "https://learn.microsoft.com/en-us/fabric/iq/overview", "type": "Documentation", "description": "An introduction to business context over OneLake, semantic models, and ontologies.", "featured": true},
+        {"title": "Ontology overview", "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/overview", "type": "Documentation", "description": "Model business entities, properties, relationships, rules, and metrics. Ontology is marked preview in the documentation."},
+        {"title": "Fabric IQ ontology MCP server", "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-use-ontology-mcp-server", "type": "Guide", "description": "Expose ontology context to compatible agent clients through MCP."},
+        {"title": "Get started with Fabric IQ", "url": "https://learn.microsoft.com/en-us/training/paths/get-started-fabric-iq/", "type": "Training", "description": "A Microsoft Learn path for getting started with Fabric IQ."},
+        {"title": "Fabric data agents in Microsoft 365 Copilot", "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-365-copilot", "type": "Guide", "description": "Bring Fabric data-agent answers into Microsoft 365 Copilot."},
+        {"title": "Fabric data agents in Copilot Studio", "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-copilot-studio", "type": "Guide", "description": "Connect Fabric data agents to Copilot Studio experiences."}
+      ]
+    },
+    {
+      "id": "foundry-iq",
+      "title": "Foundry IQ",
+      "description": "Institutional knowledge: permission-aware retrieval across authoritative enterprise sources.",
+      "resources": [
+        {"title": "What is Foundry IQ?", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq", "type": "Documentation", "description": "Knowledge bases, knowledge sources, and agentic retrieval. Availability varies by feature and API version.", "featured": true},
+        {"title": "Connect an agent to Foundry IQ", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect", "type": "Guide", "description": "Connect an agent to a knowledge base, including MCP-based integration."},
+        {"title": "Agentic retrieval overview", "url": "https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-overview", "type": "Documentation", "description": "Learn how query planning, parallel retrieval, ranking, and cited responses work together."},
+        {"title": "Knowledge sources overview", "url": "https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-overview", "type": "Documentation", "description": "Compare indexed and remote knowledge sources for a knowledge base."},
+        {"title": "Build an end-to-end agentic retrieval solution", "url": "https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-create-pipeline", "type": "Guide", "description": "A programmatic tutorial for assembling a retrieval pipeline."},
+        {"title": "Foundry IQ FAQ", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/foundry-iq-faq", "type": "Documentation", "description": "Answers to common Foundry IQ questions and integration considerations."},
+        {"title": "Private Foundry IQ agentic retrieval with AKS", "url": "https://github.com/dcasati/private-foundry-iq-agentic-retrieval-aks", "type": "Sample", "description": "Diego Casati's community reference for AKS-hosted agent execution, Azure AI Search knowledge retrieval, managed identity, and private-network validation. A sample, not a compliance certification."}
+      ]
+    },
+    {
+      "id": "field-samples",
+      "title": "Field samples and reference demos",
+      "description": "Public Microsoft GBB field projects and adjacent integration examples. These are reference implementations, not supported product guarantees.",
+      "resources": [
+        {"title": "Mira: AI copilot for frontline radio operations", "url": "https://github.com/microsoftgbb/poc-mira", "type": "Sample", "description": "A Microsoft GBB proof of concept for grounded spoken answers over push-to-talk radio, keeping reviewed procedures and live operational evidence within separate source and authorization boundaries."},
+        {"title": "Foundry regulated IQ: private agents in Teams", "url": "https://github.com/microsoftgbb/poc-foundry-regulated-iq", "type": "Sample", "description": "A Microsoft GBB synthetic-data proof of concept using Foundry agents, Foundry IQ, document approval, and per-officer or shared-agent access patterns in Teams."},
+        {"title": "Predictive finance with Fabric, Snowflake, and Copilot", "url": "https://github.com/microsoftgbb/fabric-snowflake-copilot-demo", "type": "Sample", "description": "An adjacent Microsoft GBB synthetic-data demo using semantic-model finance views, Snowflake, and invoker-scoped Microsoft 365 document access. It does not use a Fabric data-agent route or Work IQ MCP runtime; finance aggregates are not per-user RLS."}
+      ]
+    },
+    {
+      "id": "web-iq",
+      "title": "Web IQ",
+      "description": "Public-web context: fresh, ranked, citation-ready information for agents.",
+      "resources": [
+        {"title": "Microsoft Web IQ overview", "url": "https://learn.microsoft.com/en-us/web-iq/overview", "type": "Documentation", "description": "Understand Web IQ APIs, resource and application concepts, content coverage, and integration options.", "featured": true},
+        {"title": "Deploy Web IQ with the Azure portal", "url": "https://learn.microsoft.com/en-us/web-iq/get-started/deploy-azure-portal", "type": "Guide", "description": "Provision the resource needed to get started. The overview specifies a paid Azure subscription and notes that Azure credits do not apply."},
+        {"title": "Web IQ authentication", "url": "https://learn.microsoft.com/en-us/web-iq/get-started/authentication", "type": "Guide", "description": "Configure authentication for your Web IQ application."},
+        {"title": "Filter results with Web IQ scopes", "url": "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes", "type": "Guide", "description": "Define site-inclusion and site-exclusion rules. Web IQ scopes are distinct from Entra OAuth permission scopes."},
+        {"title": "Web IQ hands-on cookbook", "url": "https://github.com/microsoft/iq-series/tree/main/Web-IQ/1-Web-IQ-Grounding-Agents-with-Real-Time-Web-Search", "type": "Lab", "description": "Explore web grounding, citations, APIs, and MCP integration through the IQ Series."}
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Learning and community",
+      "description": "Hands-on learning and places to follow the Microsoft IQ ecosystem.",
+      "resources": [
+        {"title": "The Microsoft IQ Series", "url": "https://github.com/microsoft/iq-series", "type": "Training", "description": "Expert-led episodes, notebooks, and labs. The repository currently lists Foundry IQ, Work IQ, and Web IQ content; Fabric IQ episodes are marked coming soon.", "featured": true},
+        {"title": "Microsoft IQ Series video playlist", "url": "https://aka.ms/iq-series/playlist", "type": "Video", "description": "Watch the published IQ Series episodes on Microsoft Developer YouTube."},
+        {"title": "Microsoft IQ Deep Dive", "url": "https://github.com/microsoft/iqdeepdive", "type": "Training", "description": "A three-day workshop concept spanning Foundry IQ, Work IQ, Fabric IQ, and Web IQ.", "featured": true, "spotlight": 5, "interactive": {"url": "https://github.com/microsoft/iqdeepdive#run-and-invoke-the-agents", "access": "Local setup and Azure resources", "description": "Run the sample agents with the documented local playground or CLI, and experiment with independent Jupyter notebooks. This is self-hosted, not a public hosted sandbox; Azure costs and service-specific permissions, licenses, or preview access may apply."}},
+        {"title": "Microsoft IQ Live", "url": "https://developer.microsoft.com/en-us/reactor/series/S-1690/", "type": "Video", "description": "An ongoing series covering product updates, demonstrations, architecture, and new concepts."},
+        {"title": "Microsoft IQ community", "url": "https://aka.ms/microsoft-iq/discord", "type": "Community", "description": "The Discord community linked from the official documentation. Requires Discord access; the final Discord destination could not be reached during review."}
+      ]
+    }
+  ]
+}
