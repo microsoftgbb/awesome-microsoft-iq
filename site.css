@@ -38,7 +38,7 @@ h1 span { color: var(--headline-muted); }
 .context-layer strong { display: block; font-size: 17px; font-weight: 650; }.context-layer small { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
 .layer-tag { margin-left: auto; color: var(--muted); font-size: 10px; white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; padding: 3px 8px; }
 .spotlight { padding-top: 28px; border-top: 1px solid var(--line); }
-.spotlight-grid { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.spotlight-grid { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .spotlight-grid li { min-width: 0; }
 .spotlight-grid a { display: block; height: 100%; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); text-decoration: none; }
 .spotlight-grid a:hover { background: var(--soft); border-color: var(--blue); }

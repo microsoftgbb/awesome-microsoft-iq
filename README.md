@@ -9,7 +9,7 @@
 
 **Work IQ** for workplace context. **Fabric IQ** for business context. **Foundry IQ** for institutional knowledge. **Web IQ** for public-web intelligence. **Microsoft IQ business plugins** for reusable business context and guidance.
 
-49 resources across 8 categories. Editorial review: **2026-12-09**.
+50 resources across 8 categories. Editorial review: **2026-12-09**.
 
 ## In the spotlight
 
@@ -18,6 +18,7 @@
 - **[IQ Connectivity](https://microsoftgbb.github.io/iq-radar/?radar=connectivity)** - See which products connect to each IQ, with route-specific status, prerequisites, caveats, and supporting sources.
 - **[IQ Build Spectrum](https://microsoftgbb.github.io/iq-radar/?radar=connectivity&view=spectrum)** - Compare Consume, Configure, Compose, and Code approaches by customization, effort, and control.
 - **[Microsoft IQ Deep Dive](https://github.com/microsoft/iqdeepdive)** - A three-day workshop concept spanning Foundry IQ, Work IQ, Fabric IQ, and Web IQ.
+- **[IQ Central](https://aka.ms/IQcentral)** - Open IQ Central in Power Apps. Requires sign-in and appropriate organizational access; app contents could not be reviewed publicly.
 
 ## Playgrounds and interactive experiences
 
@@ -46,6 +47,7 @@ Try a browser explorer, a guided demo, or a local agent playground. Access requi
 
 ## Start here
 
+- [IQ Central](https://aka.ms/IQcentral) - Open IQ Central in Power Apps. Requires sign-in and appropriate organizational access; app contents could not be reviewed publicly.
 - [Microsoft IQ documentation](https://learn.microsoft.com/en-us/microsoft-iq/) - The official starting point for Work IQ, Fabric IQ, Foundry IQ, and Web IQ.
 - [Microsoft IQ Solution Accelerator](https://github.com/microsoft/microsoft-iq-solution-accelerator) - A supply-chain reference solution combining Work IQ, Fabric IQ, and Foundry IQ. Some integrations are preview; intended for evaluation and demonstrations.
 - [IQ Showcase](https://iqshowcase.com/) - Explore IQ click-through demos, architecture stories, and presentation assets. The landing page is public; actual showcases are private and invitation-only.
@@ -67,6 +69,7 @@ Try a browser explorer, a guided demo, or a local agent playground. Access requi
 
 Start with the shared enterprise intelligence layer and see how the four IQ services fit together.
 
+- [IQ Central](https://aka.ms/IQcentral) - **Tool.** Open IQ Central in Power Apps. Requires sign-in and appropriate organizational access; app contents could not be reviewed publicly.
 - [Microsoft IQ documentation](https://learn.microsoft.com/en-us/microsoft-iq/) - **Documentation.** The official starting point for Work IQ, Fabric IQ, Foundry IQ, and Web IQ.
 - [Microsoft IQ Solution Accelerator](https://github.com/microsoft/microsoft-iq-solution-accelerator) - **Sample.** A supply-chain reference solution combining Work IQ, Fabric IQ, and Foundry IQ. Some integrations are preview; intended for evaluation and demonstrations.
 - [Solution accelerator architecture](https://github.com/microsoft/microsoft-iq-solution-accelerator/blob/main/docs/TechnicalArchitecture.md) - **Architecture.** Explore how the accelerator connects enterprise knowledge, business data, and Copilot workflows.
@@ -184,17 +187,17 @@ Hands-on learning and places to follow the Microsoft IQ ecosystem.
 
 ## Curation and contributions
 
-A public-source field collection, not an Awesome certification or a product support commitment. Product availability, licensing, previews, and API versions change: check each source before using it. No tenant content, internal links, or private conversations are included.
+A field collection of public resources and explicitly labeled access-restricted destinations, not an Awesome certification or a product support commitment. Product availability, licensing, previews, and API versions change: check each source before using it. No tenant content or private conversations are included.
 
 Microsoft IQ business plugins curate reusable business context and guidance. Work IQ coding-agent plugins package developer skills and tools. Business Applications in Work IQ adds Dynamics 365 and Power Apps context. These related concepts are not interchangeable.
 
-Curation was informed by a bounded Work IQ review of shared resource links, followed by independent public-source verification. The review was not an exhaustive sharing-frequency analysis. Private message text, participants, customer details, tenant links, and sharing counts are not published. Invitation-only resources are labeled, and resources without a publicly accessible destination are excluded.
+Curation was informed by a bounded Work IQ review of shared resource links, followed by independent public-source verification. The review was not an exhaustive sharing-frequency analysis. Private message text, participants, customer details, tenant links, and sharing counts are not published. Access-restricted resources are labeled. IQ Central is included at the curator's request using its supplied short link; its Power Apps contents could not be reviewed publicly.
 
 Inspired by the categorized, short-description format of [Awesome Cloud Native](https://awesome.jimmysong.io/). Descriptions here are original summaries, not copied list content.
 
 Prefer authoritative documentation and maintained repositories over generic landing pages. Include practical learning material and call out meaningful access or preview caveats. Entries include official Microsoft documentation, Microsoft GBB field projects, and clearly attributed community samples; inclusion does not imply product support or endorsement.
 
-To contribute, edit `catalog.json`: choose one category, add a public HTTPS URL, a clear title, an accurate type, and one concise description. Avoid duplicate URLs, link shorteners when a stable canonical URL is known, tracking parameters, credentials, tenant-specific links, and private workplace excerpts. Verify the destination and factual description before changing the editorial review date. Business-plugin labs must remain separate from developer plugin catalogs.
+To contribute, edit `catalog.json`: choose one category, add a public HTTPS URL, a clear title, an accurate type, and one concise description. Avoid duplicate URLs, link shorteners when a stable canonical URL is known, tracking parameters, credentials, tenant-specific links, and private workplace excerpts. IQ Central retains its curator-supplied short link rather than exposing the tenant-specific destination. Verify the destination and factual description before changing the editorial review date. Business-plugin labs must remain separate from developer plugin catalogs.
 
 ## Website and maintenance
 

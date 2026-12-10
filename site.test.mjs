@@ -116,7 +116,10 @@ test("spotlights precede the directory and preserve ordered deep links in both f
   const spotlightMarkdown = markdown.slice(markdown.indexOf("## In the spotlight"), markdown.indexOf("## Playgrounds and interactive experiences"));
   const highlights = catalog.categories.flatMap((category) => category.resources)
     .filter((resource) => resource.spotlight !== undefined).sort((a, b) => a.spotlight - b.spotlight);
-  assert.equal(highlights.length, 5);
+  assert.equal(highlights.length, 6);
+  const iqCentral = highlights.find((resource) => resource.url === "https://aka.ms/IQcentral");
+  assert.ok(iqCentral);
+  assert.match(iqCentral.description, /Requires sign-in and appropriate organizational access/);
   let htmlPosition = -1;
   let markdownPosition = -1;
   for (const resource of highlights) {
