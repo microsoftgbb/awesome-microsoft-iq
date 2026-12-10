@@ -108,7 +108,7 @@ test("generated Markdown and HTML include every resource and working category an
   assert.equal((html.match(/class="resource"/g) ?? []).length, catalog.categories.flatMap((category) => category.resources).length);
   const footer = html.slice(html.indexOf("<footer>"), html.indexOf("</footer>"));
   assert.ok(html.indexOf("<footer>") > html.indexOf("</main>"));
-  assert.ok(footer.includes('Contact <a href="mailto:diego.casati@microsoft.com">Diego Casati</a>'));
+  assert.ok(footer.includes('Curated by the IQ Global Black Belt team at Microsoft - Contact <a href="mailto:diego.casati@microsoft.com">Diego Casati</a>'));
   assert.ok(!footer.includes(">diego.casati@microsoft.com<"));
 });
 
