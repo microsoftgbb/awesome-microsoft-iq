@@ -108,7 +108,8 @@ test("generated Markdown and HTML include every resource and working category an
   assert.equal((html.match(/class="resource"/g) ?? []).length, catalog.categories.flatMap((category) => category.resources).length);
   const footer = html.slice(html.indexOf("<footer>"), html.indexOf("</footer>"));
   assert.ok(html.indexOf("<footer>") > html.indexOf("</main>"));
-  assert.ok(footer.includes('Contact Diego Casati (<a href="mailto:diego.casati@microsoft.com">diego.casati@microsoft.com</a>)'));
+  assert.ok(footer.includes('Contact <a href="mailto:diego.casati@microsoft.com">Diego Casati</a>'));
+  assert.ok(!footer.includes(">diego.casati@microsoft.com<"));
 });
 
 test("spotlights precede the directory and preserve ordered deep links in both formats", async () => {
