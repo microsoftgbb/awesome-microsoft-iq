@@ -5,8 +5,6 @@
 
 **A curated list by the IQ GBB team.**
 
-Maintained by the IQ GBB team.
-
 [Browse the website](https://microsoftgbb.github.io/awesome-microsoft-iq/) | [GitHub repository](https://github.com/microsoftgbb/awesome-microsoft-iq)
 
 **Work IQ** for workplace context. **Fabric IQ** for business context. **Foundry IQ** for institutional knowledge. **Web IQ** for public-web intelligence. **Microsoft IQ business plugins** for reusable business context and guidance.
