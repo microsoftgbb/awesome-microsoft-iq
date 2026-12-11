@@ -9,7 +9,7 @@
 
 **Work IQ** for workplace context. **Fabric IQ** for business context. **Foundry IQ** for institutional knowledge. **Web IQ** for public-web intelligence. **Microsoft IQ business plugins** for reusable business context and guidance.
 
-50 resources across 8 categories. Editorial review: **2026-12-09**.
+51 resources across 8 categories. Editorial review: **2026-12-11**.
 
 ## In the spotlight
 
@@ -164,6 +164,7 @@ Public Microsoft GBB field projects and adjacent integration examples. These are
 Public-web context: fresh, ranked, citation-ready information for agents.
 
 - [Microsoft Web IQ overview](https://learn.microsoft.com/en-us/web-iq/overview) - **Documentation.** Understand Web IQ APIs, resource and application concepts, content coverage, and integration options.
+- [Web IQ samples](https://github.com/microsoft/webiq-samples) - **Sample.** Official runnable examples, deployment samples, and agent instruction skills for Web IQ. Educational, not production-ready; review each sample's Azure setup, authentication, and usage costs.
 - [Deploy Web IQ with the Azure portal](https://learn.microsoft.com/en-us/web-iq/get-started/deploy-azure-portal) - **Guide.** Provision the resource needed to get started. The overview specifies a paid Azure subscription and notes that Azure credits do not apply.
 - [Web IQ authentication](https://learn.microsoft.com/en-us/web-iq/get-started/authentication) - **Guide.** Configure authentication for your Web IQ application.
 - [Filter results with Web IQ scopes](https://learn.microsoft.com/en-us/web-iq/guides/create-scopes) - **Guide.** Define site-inclusion and site-exclusion rules. Web IQ scopes are distinct from Entra OAuth permission scopes.

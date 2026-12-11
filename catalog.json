@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-11",
   "categories": [
     {
       "id": "microsoft-iq",
@@ -89,6 +89,7 @@
       "description": "Public-web context: fresh, ranked, citation-ready information for agents.",
       "resources": [
         {"title": "Microsoft Web IQ overview", "url": "https://learn.microsoft.com/en-us/web-iq/overview", "type": "Documentation", "description": "Understand Web IQ APIs, resource and application concepts, content coverage, and integration options.", "featured": true},
+        {"title": "Web IQ samples", "url": "https://github.com/microsoft/webiq-samples", "type": "Sample", "description": "Official runnable examples, deployment samples, and agent instruction skills for Web IQ. Educational, not production-ready; review each sample's Azure setup, authentication, and usage costs."},
         {"title": "Deploy Web IQ with the Azure portal", "url": "https://learn.microsoft.com/en-us/web-iq/get-started/deploy-azure-portal", "type": "Guide", "description": "Provision the resource needed to get started. The overview specifies a paid Azure subscription and notes that Azure credits do not apply."},
         {"title": "Web IQ authentication", "url": "https://learn.microsoft.com/en-us/web-iq/get-started/authentication", "type": "Guide", "description": "Configure authentication for your Web IQ application."},
         {"title": "Filter results with Web IQ scopes", "url": "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes", "type": "Guide", "description": "Define site-inclusion and site-exclusion rules. Web IQ scopes are distinct from Entra OAuth permission scopes."},
