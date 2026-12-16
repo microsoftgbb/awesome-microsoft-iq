@@ -35,7 +35,6 @@
       "resources": [
         {"title": "Work IQ overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/", "type": "Documentation", "description": "Understand chat, context, tools, workspaces, governance, and API access.", "featured": true},
         {"title": "Work IQ MCP server, CLI, and plugins", "url": "https://github.com/microsoft/work-iq", "type": "Tool", "description": "Official repository for connecting coding assistants to Work IQ, with setup and administration guidance.", "featured": true},
-        {"title": "Work IQ developer plugin catalog", "url": "https://github.com/microsoft/work-iq/blob/main/PLUGINS.md", "type": "Tool", "description": "Coding-agent plugins for Work IQ, Microsoft 365 Agents Toolkit, and read-only productivity workflows. Distinct from Microsoft IQ business plugins."},
         {"title": "Work IQ administrator enablement", "url": "https://github.com/microsoft/work-iq/blob/main/ADMIN-INSTRUCTIONS.md", "type": "Guide", "description": "Tenant administrator setup and consent guidance for the repository's Work IQ integration."},
         {"title": "Work IQ samples", "url": "https://github.com/microsoft/work-iq-samples", "type": "Sample", "description": "Official sample code for building with Work IQ."},
         {"title": "Work IQ A2A overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/a2a/overview", "type": "Documentation", "description": "Agent-to-agent collaboration for conversational workplace intelligence."},
@@ -95,6 +94,17 @@
         {"title": "Web IQ authentication", "url": "https://learn.microsoft.com/en-us/web-iq/get-started/authentication", "type": "Guide", "description": "Configure authentication for your Web IQ application."},
         {"title": "Filter results with Web IQ scopes", "url": "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes", "type": "Guide", "description": "Define site-inclusion and site-exclusion rules. Web IQ scopes are distinct from Entra OAuth permission scopes."},
         {"title": "Web IQ hands-on cookbook", "url": "https://github.com/microsoft/iq-series/tree/main/Web-IQ/1-Web-IQ-Grounding-Agents-with-Real-Time-Web-Search", "type": "Lab", "description": "Explore web grounding, citations, APIs, and MCP integration through the IQ Series."}
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "description": "Reusable agent instructions and skill bundles for building with Microsoft IQ. Distinct from Microsoft IQ business plugins and MCP servers; live capabilities depend on the connected tools and permissions.",
+      "resources": [
+        {"title": "Microsoft Fabric Skills", "url": "https://github.com/microsoft/skills-for-fabric", "type": "Tool", "description": "Reusable skills for Fabric engineering, operations, Power BI, and IQ workflows, including report and semantic-model questions and ontology workflows. Live operations require authentication and workload-specific permissions."},
+        {"title": "Foundry IQ Skills", "url": "https://github.com/microsoft/azure-skills/tree/main/.github/plugins/foundry-iq-skills", "type": "Tool", "description": "An installable plugin for Azure AI Search, document-grounded agents, entity and topic graphs, and ontology workflows. Live operations require Azure resources, permissions, and feature availability; the complete graph demo has platform restrictions."},
+        {"title": "Work IQ skills and plugins", "url": "https://github.com/microsoft/work-iq/blob/main/PLUGINS.md", "type": "Tool", "description": "Coding-agent skills and plugins for Work IQ, Microsoft 365 agent development, and read-only productivity workflows. Tenant enablement and administrator consent apply. Distinct from Microsoft IQ business plugins."},
+        {"title": "Web IQ Auto agent skills", "url": "https://github.com/microsoft/webiq-samples/tree/main/agent-skills", "type": "Tool", "description": "A general research base prompt and an optional efficiency skill for agents connected to Web IQ Auto. Validate in your setup: efficiency may trade completeness for fewer tokens and does not guarantee lower total cost."}
       ]
     },
     {

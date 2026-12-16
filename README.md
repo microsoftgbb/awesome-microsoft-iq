@@ -9,7 +9,7 @@
 
 **Work IQ** for workplace context. **Fabric IQ** for business context. **Foundry IQ** for institutional knowledge. **Web IQ** for public-web intelligence. **Microsoft IQ business plugins** for reusable business context and guidance.
 
-52 resources across 8 categories. Editorial review: **2026-12-16**.
+55 resources across 9 categories. Editorial review: **2026-12-16**.
 
 ## In the spotlight
 
@@ -42,6 +42,7 @@ Try a browser explorer, a guided demo, or a local agent playground. Access requi
 - [Foundry IQ](#foundry-iq)
 - [Field samples and reference demos](#field-samples)
 - [Web IQ](#web-iq)
+- [Skills](#skills)
 - [Learning and community](#learning)
 - [Curation and contributions](#curation-and-contributions)
 - [Website and maintenance](#website-and-maintenance)
@@ -103,7 +104,6 @@ Workplace context: people, collaboration, organizational knowledge, and workflow
 
 - [Work IQ overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/) - **Documentation.** Understand chat, context, tools, workspaces, governance, and API access.
 - [Work IQ MCP server, CLI, and plugins](https://github.com/microsoft/work-iq) - **Tool.** Official repository for connecting coding assistants to Work IQ, with setup and administration guidance.
-- [Work IQ developer plugin catalog](https://github.com/microsoft/work-iq/blob/main/PLUGINS.md) - **Tool.** Coding-agent plugins for Work IQ, Microsoft 365 Agents Toolkit, and read-only productivity workflows. Distinct from Microsoft IQ business plugins.
 - [Work IQ administrator enablement](https://github.com/microsoft/work-iq/blob/main/ADMIN-INSTRUCTIONS.md) - **Guide.** Tenant administrator setup and consent guidance for the repository's Work IQ integration.
 - [Work IQ samples](https://github.com/microsoft/work-iq-samples) - **Sample.** Official sample code for building with Work IQ.
 - [Work IQ A2A overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/a2a/overview) - **Documentation.** Agent-to-agent collaboration for conversational workplace intelligence.
@@ -171,6 +171,19 @@ Public-web context: fresh, ranked, citation-ready information for agents.
 - [Web IQ authentication](https://learn.microsoft.com/en-us/web-iq/get-started/authentication) - **Guide.** Configure authentication for your Web IQ application.
 - [Filter results with Web IQ scopes](https://learn.microsoft.com/en-us/web-iq/guides/create-scopes) - **Guide.** Define site-inclusion and site-exclusion rules. Web IQ scopes are distinct from Entra OAuth permission scopes.
 - [Web IQ hands-on cookbook](https://github.com/microsoft/iq-series/tree/main/Web-IQ/1-Web-IQ-Grounding-Agents-with-Real-Time-Web-Search) - **Lab.** Explore web grounding, citations, APIs, and MCP integration through the IQ Series.
+
+[Back to contents](#contents)
+
+<a id="skills"></a>
+
+## Skills
+
+Reusable agent instructions and skill bundles for building with Microsoft IQ. Distinct from Microsoft IQ business plugins and MCP servers; live capabilities depend on the connected tools and permissions.
+
+- [Microsoft Fabric Skills](https://github.com/microsoft/skills-for-fabric) - **Tool.** Reusable skills for Fabric engineering, operations, Power BI, and IQ workflows, including report and semantic-model questions and ontology workflows. Live operations require authentication and workload-specific permissions.
+- [Foundry IQ Skills](https://github.com/microsoft/azure-skills/tree/main/.github/plugins/foundry-iq-skills) - **Tool.** An installable plugin for Azure AI Search, document-grounded agents, entity and topic graphs, and ontology workflows. Live operations require Azure resources, permissions, and feature availability; the complete graph demo has platform restrictions.
+- [Work IQ skills and plugins](https://github.com/microsoft/work-iq/blob/main/PLUGINS.md) - **Tool.** Coding-agent skills and plugins for Work IQ, Microsoft 365 agent development, and read-only productivity workflows. Tenant enablement and administrator consent apply. Distinct from Microsoft IQ business plugins.
+- [Web IQ Auto agent skills](https://github.com/microsoft/webiq-samples/tree/main/agent-skills) - **Tool.** A general research base prompt and an optional efficiency skill for agents connected to Web IQ Auto. Validate in your setup: efficiency may trade completeness for fewer tokens and does not guarantee lower total cost.
 
 [Back to contents](#contents)
 
