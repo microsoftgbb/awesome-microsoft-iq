@@ -9,7 +9,7 @@
 
 **Work IQ** for workplace context. **Fabric IQ** for business context. **Foundry IQ** for institutional knowledge. **Web IQ** for public-web intelligence. **Microsoft IQ business plugins** for reusable business context and guidance.
 
-51 resources across 8 categories. Editorial review: **2026-12-11**.
+52 resources across 8 categories. Editorial review: **2026-12-16**.
 
 ## In the spotlight
 
@@ -29,6 +29,7 @@ Try a browser explorer, a guided demo, or a local agent playground. Access requi
 - [IQ Connectivity](https://microsoftgbb.github.io/iq-radar/?radar=connectivity) - **Public browser explorer.** Explore the connection map to understand which products connect to each IQ and inspect route-specific context. Does not connect to your tenant or execute API calls.
 - [IQ Build Spectrum](https://microsoftgbb.github.io/iq-radar/?radar=connectivity&view=spectrum) - **Public browser explorer.** Explore the Consume, Configure, Compose, and Code spectrum to compare effort and control. A planning aid, not a deployment wizard.
 - [Microsoft 365 Copilot and Work IQ interactive demo](https://interactivedemo.microsoft.com/) - **Sign-in for live interactions.** Explore MCP sample requests and responses, talk to Work IQ through A2A, and inspect REST requests in Demo or Live mode. Live access depends on your account and tenant configuration.
+- [Ontology Playground (Preview)](https://microsoft.github.io/Ontology-Playground/#/) - **Public browser playground.** Explore sample ontologies, inspect entities and relationships, design your own, and import or export RDF/XML. Core learning and editing run in the browser; this preview playground is not a live Fabric workspace. Publishing to the community catalogue requires GitHub sign-in.
 - [Microsoft IQ Deep Dive](https://github.com/microsoft/iqdeepdive#run-and-invoke-the-agents) - **Local setup and Azure resources.** Run the sample agents with the documented local playground or CLI, and experiment with independent Jupyter notebooks. This is self-hosted, not a public hosted sandbox; Azure costs and service-specific permissions, licenses, or preview access may apply.
 
 ## Contents
@@ -122,6 +123,7 @@ Business context: unified data, semantic models, ontologies, and relationships.
 
 - [What is Fabric IQ?](https://learn.microsoft.com/en-us/fabric/iq/overview) - **Documentation.** An introduction to business context over OneLake, semantic models, and ontologies.
 - [Ontology overview](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview) - **Documentation.** Model business entities, properties, relationships, rules, and metrics. Ontology is marked preview in the documentation.
+- [Ontology Playground (Preview)](https://microsoft.github.io/Ontology-Playground/#/) - **Tool.** A free, open-source browser playground for learning ontology concepts and Microsoft Fabric IQ through interactive graphs, a visual designer, and guided lessons.
 - [Fabric IQ ontology MCP server](https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-use-ontology-mcp-server) - **Guide.** Expose ontology context to compatible agent clients through MCP.
 - [Get started with Fabric IQ](https://learn.microsoft.com/en-us/training/paths/get-started-fabric-iq/) - **Training.** A Microsoft Learn path for getting started with Fabric IQ.
 - [Fabric data agents in Microsoft 365 Copilot](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-365-copilot) - **Guide.** Bring Fabric data-agent answers into Microsoft 365 Copilot.

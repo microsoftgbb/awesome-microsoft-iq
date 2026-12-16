@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-16",
   "categories": [
     {
       "id": "microsoft-iq",
@@ -53,6 +53,7 @@
       "resources": [
         {"title": "What is Fabric IQ?", "url": "https://learn.microsoft.com/en-us/fabric/iq/overview", "type": "Documentation", "description": "An introduction to business context over OneLake, semantic models, and ontologies.", "featured": true},
         {"title": "Ontology overview", "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/overview", "type": "Documentation", "description": "Model business entities, properties, relationships, rules, and metrics. Ontology is marked preview in the documentation."},
+        {"title": "Ontology Playground (Preview)", "url": "https://microsoft.github.io/Ontology-Playground/#/", "type": "Tool", "description": "A free, open-source browser playground for learning ontology concepts and Microsoft Fabric IQ through interactive graphs, a visual designer, and guided lessons.", "interactive": {"access": "Public browser playground", "description": "Explore sample ontologies, inspect entities and relationships, design your own, and import or export RDF/XML. Core learning and editing run in the browser; this preview playground is not a live Fabric workspace. Publishing to the community catalogue requires GitHub sign-in."}},
         {"title": "Fabric IQ ontology MCP server", "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/how-to-use-ontology-mcp-server", "type": "Guide", "description": "Expose ontology context to compatible agent clients through MCP."},
         {"title": "Get started with Fabric IQ", "url": "https://learn.microsoft.com/en-us/training/paths/get-started-fabric-iq/", "type": "Training", "description": "A Microsoft Learn path for getting started with Fabric IQ."},
         {"title": "Fabric data agents in Microsoft 365 Copilot", "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-365-copilot", "type": "Guide", "description": "Bring Fabric data-agent answers into Microsoft 365 Copilot."},
